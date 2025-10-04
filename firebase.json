@@ -1,0 +1,8 @@
+{
+  "firestore": {
+    "database": "my-ai-travael-journal",
+    "location": "nam5",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}
